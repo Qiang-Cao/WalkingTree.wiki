@@ -1,0 +1,1 @@
+I believe life is akin to running a company with constant innovation. 
